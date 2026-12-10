@@ -1,4 +1,4 @@
 
 
-         statement  ::=   metaArgument "→" ` metaArgument (-7) ;
+         statement  ::=   metaArgument "→" ` metaArgument - LOGIC_MATERIAL_CONDITIONAL ;
 
